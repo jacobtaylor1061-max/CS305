@@ -10,11 +10,11 @@
 
 ## Which part of the vulnerability assessment was challenging or helpful to you?
 
-### What I found challenging during the vulnerability assessment was implementing the OWASP Dependency Check. This project was my first time doing something like that, and I ran into a myriad of problems that were frustrating before I finally got it working correctly. Once I got the hang of adding and running the dependency check, it was smooth sailing. I found automated testing super interesting because, before this course, I had no idea how dependent libraries worked or how they could cause serious security vulnerabilities. 
+### What I found challenging during the vulnerability assessment was implementing the OWASP Dependency Check. This project was my first time doing something like that, and I ran into a myriad of problems that were frustrating before I finally got it working correctly. Once I got the hang of adding and running the dependency check, it was smooth sailing. I found the dependency check to be super interesting because, before this course, I had no idea how dependent libraries worked or how they could cause serious security vulnerabilities. 
 
 ## How did you increase layers of security? In the future, what would you use to assess vulnerabilities and decide which mitigation techniques to use?
 
-### To increase layers of security, I suggested reviewing the dependency CVEs identified by the OWASP check and fixing numerous codebase issues. The issues included hardcoded administrative credentials and inconsistent input validation; ensuring the application starts on HTTPS rather than HTTP; establishing strong authentication and authorization controls; adding bounds checking; and updating naming conventions to follow PascalCase, the standard Java naming convention. From what I've learned, I would continue to use the same automated and manual code testing techniques for future projects. Using a healthy mix of automated and manual testing will help me efficiently and accurately identify security vulnerabilities that might threaten the software I review or develop. 
+### To increase layers of security, I suggested reviewing the dependency CVEs identified by the OWASP check and fixing numerous codebase issues. The issues included hardcoded administrative credentials and inconsistent input validation; ensuring the application starts on HTTPS rather than HTTP; establishing strong authentication and authorization controls; adding bounds checking; and updating naming conventions to follow PascalCase, the standard Java naming convention. From what I've learned, I would continue to use the same dependency check and manual code testing techniques for future projects. Using a healthy mix of dependency checks and manual testing will help me identify security vulnerabilities efficiently and accurately in the software I review or develop. 
 
 ## How did you make certain the code and software application were functional and secure? After refactoring the code, how did you check to see whether you introduced new vulnerabilities?
 
@@ -22,7 +22,7 @@
 
 ## What resources, tools, or coding practices did you use that might be helpful in future assignments or tasks?
 
-### I found this course's reading material especially helpful, as I had never considered how important or broad security is in software development. I also found that the OWASP Dependency Check helped me see how useful automated testing is in coding and how effective it can be at highlighting hidden security vulnerabilities that could take me days to identify manually. As I continue my academic journey, I will keep these valuable resources in mind and continue developing my ability to use them successfully. 
+### I found this course's reading material especially helpful, as I had never considered how important or broad security is in software development. I also found that the OWASP Dependency Check helped me see how useful it is in coding and how effective it can be at highlighting hidden security vulnerabilities that could take me days to identify manually. As I continue my academic journey, I will keep these valuable resources in mind and continue developing my ability to use them successfully. 
 
 ## Employers sometimes ask for examples of work that you have successfully completed to show your skills, knowledge, and experience. What might you show future employers from this assignment?
 
